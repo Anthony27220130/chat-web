@@ -1,10 +1,15 @@
 import { Component } from '@angular/core';
-import { ChatComponent } from "./components/chat.component";
+import { RouterOutlet } from '@angular/router';
+import { HeaderComponent } from './components/header.component';
 
 @Component({
   selector: 'app-root',
-  imports: [ChatComponent],
-  templateUrl: './app.component.html'
+  imports: [RouterOutlet, HeaderComponent],
+  template: `
+    <app-header></app-header>
+    <router-outlet></router-outlet>
+  `,
+  styles: []
 })
 export class AppComponent {
 }
